@@ -1,0 +1,316 @@
+{
+  "date_counts": {
+    "2026-12-05": 14,
+    "2026-12-22": 3
+  },
+  "games": [
+    {
+      "away_team": "Wake Forest Demon Deacons",
+      "away_team_id": "154",
+      "broadcast": "ABC",
+      "event_id": "401858318",
+      "game_date": "2026-12-05",
+      "home_team": "Miami Hurricanes",
+      "home_team_id": "2390",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "away_team": "North Texas Mean Green",
+      "away_team_id": "249",
+      "broadcast": "ABC",
+      "event_id": "401869532",
+      "game_date": "2026-12-05",
+      "home_team": "UTSA Roadrunners",
+      "home_team_id": "2636",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Alamodome"
+    },
+    {
+      "away_team": "UCLA Bruins",
+      "away_team_id": "26",
+      "broadcast": "Fox",
+      "event_id": "401869534",
+      "game_date": "2026-12-05",
+      "home_team": "Indiana Hoosiers",
+      "home_team_id": "84",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Lucas Oil Stadium"
+    },
+    {
+      "away_team": "Toledo Rockets",
+      "away_team_id": "2649",
+      "broadcast": "ESPN",
+      "event_id": "401869536",
+      "game_date": "2026-12-05",
+      "home_team": "Buffalo Bulls",
+      "home_team_id": "2084",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Ford Field"
+    },
+    {
+      "away_team": "Texas Longhorns",
+      "away_team_id": "251",
+      "broadcast": "ABC",
+      "event_id": "401869545",
+      "game_date": "2026-12-05",
+      "home_team": "Georgia Bulldogs",
+      "home_team_id": "61",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Halftime",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "away_team": "Alabama A&M Bulldogs",
+      "away_team_id": "2010",
+      "broadcast": "ESPN2",
+      "event_id": "401872642",
+      "game_date": "2026-12-05",
+      "home_team": "Prairie View A&M Panthers",
+      "home_team_id": "2504",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "In Progress",
+      "venue": "Panther Stadium"
+    },
+    {
+      "away_team": "Northern Arizona Lumberjacks",
+      "away_team_id": "2464",
+      "broadcast": "ESPN",
+      "event_id": "401934103",
+      "game_date": "2026-12-05",
+      "home_team": "South Dakota Coyotes",
+      "home_team_id": "233",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "The DakotaDome"
+    },
+    {
+      "away_team": "North Dakota Fighting Hawks",
+      "away_team_id": "155",
+      "broadcast": "ESPN+",
+      "event_id": "401934104",
+      "game_date": "2026-12-05",
+      "home_team": "Mercer Bears",
+      "home_team_id": "2382",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Five Star Stadium"
+    },
+    {
+      "away_team": "Harvard Crimson",
+      "away_team_id": "108",
+      "broadcast": "ESPN+",
+      "event_id": "401934105",
+      "game_date": "2026-12-05",
+      "home_team": "Montana State Bobcats",
+      "home_team_id": "147",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Bobcat Stadium (MT)"
+    },
+    {
+      "away_team": "Montana Grizzlies",
+      "away_team_id": "149",
+      "broadcast": "ESPN+",
+      "event_id": "401934106",
+      "game_date": "2026-12-05",
+      "home_team": "Tarleton State Texans",
+      "home_team_id": "2627",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "In Progress",
+      "venue": "Tarleton Memorial Stadium"
+    },
+    {
+      "away_team": "Weber State Wildcats",
+      "away_team_id": "2692",
+      "broadcast": "ESPN+",
+      "event_id": "401934107",
+      "game_date": "2026-12-05",
+      "home_team": "South Dakota State Jackrabbits",
+      "home_team_id": "2571",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "In Progress",
+      "venue": "Dana J. Dykhouse Stadium"
+    },
+    {
+      "away_team": "Austin Peay Governors",
+      "away_team_id": "2046",
+      "broadcast": "ESPN+",
+      "event_id": "401934108",
+      "game_date": "2026-12-05",
+      "home_team": "Lamar Cardinals",
+      "home_team_id": "2320",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Provost Umphrey Stadium"
+    },
+    {
+      "away_team": "Lehigh Mountain Hawks",
+      "away_team_id": "2329",
+      "broadcast": "ESPN+",
+      "event_id": "401934109",
+      "game_date": "2026-12-05",
+      "home_team": "Stephen F. Austin Lumberjacks",
+      "home_team_id": "2617",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "In Progress",
+      "venue": "Homer Bryce Stadium"
+    },
+    {
+      "away_team": "Tennessee Tech Golden Eagles",
+      "away_team_id": "2635",
+      "broadcast": "ESPN+",
+      "event_id": "401934110",
+      "game_date": "2026-12-05",
+      "home_team": "Youngstown State Penguins",
+      "home_team_id": "2754",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Final",
+      "venue": "Stambaugh Stadium"
+    },
+    {
+      "away_team": "Delaware Blue Hens",
+      "away_team_id": "48",
+      "broadcast": "ESPN",
+      "event_id": "401874409",
+      "game_date": "2026-12-22",
+      "home_team": "Miami (OH) RedHawks",
+      "home_team_id": "193",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Juan Ram\u00f3n Loubriel Stadium"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "ESPN",
+      "event_id": "401874410",
+      "game_date": "2026-12-22",
+      "home_team": "TBD",
+      "home_team_id": "-1",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Acrisure Bounce House"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "ESPN",
+      "event_id": "401874411",
+      "game_date": "2026-12-22",
+      "home_team": "TBD",
+      "home_team_id": "-1",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Independence Stadium"
+    }
+  ],
+  "generated_at": "2026-12-05T23:10:48Z",
+  "identity_policy": {
+    "authority": "ESPN",
+    "fuzzy_matching": false,
+    "official_event_ids_only": true,
+    "sportsbook_projection_weight": 0.0,
+    "synthetic_ids": false
+  },
+  "market_dates": [
+    "2026-12-05",
+    "2026-12-22"
+  ],
+  "provider_future_matchups": 4,
+  "purpose": "Official ESPN identity coverage for the complete live FanDuel NCAAF market-date horizon; market data never enters projection math.",
+  "version": 1,
+  "window": {
+    "end": "2026-12-22",
+    "start": "2026-12-05"
+  }
+}
