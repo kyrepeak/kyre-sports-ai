@@ -1,0 +1,922 @@
+{
+  "date_counts": {
+    "2026-12-12": 5,
+    "2026-12-15": 2,
+    "2026-12-16": 1,
+    "2026-12-18": 3,
+    "2026-12-19": 5,
+    "2026-12-21": 2,
+    "2026-12-22": 3,
+    "2026-12-23": 4,
+    "2026-12-24": 2,
+    "2026-12-26": 5,
+    "2026-12-28": 2,
+    "2026-12-29": 3,
+    "2026-12-30": 3,
+    "2026-12-31": 4,
+    "2027-01-01": 3,
+    "2027-01-02": 4
+  },
+  "games": [
+    {
+      "away_team": "Navy Midshipmen",
+      "away_team_id": "2426",
+      "broadcast": "CBS",
+      "event_id": "401862844",
+      "game_date": "2026-12-12",
+      "home_team": "Army Black Knights",
+      "home_team_id": "349",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "MetLife Stadium"
+    },
+    {
+      "away_team": "Prairie View A&M Panthers",
+      "away_team_id": "2504",
+      "broadcast": "ABC",
+      "event_id": "401874421",
+      "game_date": "2026-12-12",
+      "home_team": "South Carolina State Bulldogs",
+      "home_team_id": "2569",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "away_team": "Youngstown State Penguins",
+      "away_team_id": "2754",
+      "broadcast": "ESPN",
+      "event_id": "401934112",
+      "game_date": "2026-12-12",
+      "home_team": "South Dakota State Jackrabbits",
+      "home_team_id": "2571",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Dana J. Dykhouse Stadium"
+    },
+    {
+      "away_team": "South Dakota Coyotes",
+      "away_team_id": "233",
+      "broadcast": "ESPN",
+      "event_id": "401934113",
+      "game_date": "2026-12-12",
+      "home_team": "Tarleton State Texans",
+      "home_team_id": "2627",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Tarleton Memorial Stadium"
+    },
+    {
+      "away_team": "Austin Peay Governors",
+      "away_team_id": "2046",
+      "broadcast": "ESPN+",
+      "event_id": "401934114",
+      "game_date": "2026-12-12",
+      "home_team": "Stephen F. Austin Lumberjacks",
+      "home_team_id": "2617",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Homer Bryce Stadium"
+    },
+    {
+      "away_team": "Kennesaw State Owls",
+      "away_team_id": "338",
+      "broadcast": "ESPN",
+      "event_id": "401874403",
+      "game_date": "2026-12-15",
+      "home_team": "Tulsa Golden Hurricane",
+      "home_team_id": "202",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Cramton Bowl"
+    },
+    {
+      "away_team": "Buffalo Bulls",
+      "away_team_id": "2084",
+      "broadcast": "ESPN",
+      "event_id": "401874404",
+      "game_date": "2026-12-15",
+      "home_team": "North Texas Mean Green",
+      "home_team_id": "249",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Ford Center At The Star"
+    },
+    {
+      "away_team": "South Alabama Jaguars",
+      "away_team_id": "6",
+      "broadcast": "CBSSN",
+      "event_id": "401932016",
+      "game_date": "2026-12-16",
+      "home_team": "Fresno State Bulldogs",
+      "home_team_id": "278",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Hiram Bithorn Stadium"
+    },
+    {
+      "away_team": "Indiana Hoosiers",
+      "away_team_id": "84",
+      "broadcast": "ESPN",
+      "event_id": "401874295",
+      "game_date": "2026-12-18",
+      "home_team": "BYU Cougars",
+      "home_team_id": "252",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "LaVell Edwards Stadium"
+    },
+    {
+      "away_team": "UConn Huskies",
+      "away_team_id": "41",
+      "broadcast": "ESPN",
+      "event_id": "401874405",
+      "game_date": "2026-12-18",
+      "home_team": "Florida Atlantic Owls",
+      "home_team_id": "2226",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Flagler Credit Union Stadium"
+    },
+    {
+      "away_team": "Cincinnati Bearcats",
+      "away_team_id": "2132",
+      "broadcast": "ESPN",
+      "event_id": "401874406",
+      "game_date": "2026-12-18",
+      "home_team": "Alabama Crimson Tide",
+      "home_team_id": "333",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Raymond James Stadium"
+    },
+    {
+      "away_team": "Iowa Hawkeyes",
+      "away_team_id": "2294",
+      "broadcast": "ABC, ESPN",
+      "event_id": "401874296",
+      "game_date": "2026-12-19",
+      "home_team": "Tennessee Volunteers",
+      "home_team_id": "2633",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Neyland Stadium"
+    },
+    {
+      "away_team": "Boise State Broncos",
+      "away_team_id": "68",
+      "broadcast": "TNT",
+      "event_id": "401874297",
+      "game_date": "2026-12-19",
+      "home_team": "Texas Longhorns",
+      "home_team_id": "251",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "DKR-Texas Memorial Stadium"
+    },
+    {
+      "away_team": "Texas Tech Red Raiders",
+      "away_team_id": "2641",
+      "broadcast": "TNT",
+      "event_id": "401874298",
+      "game_date": "2026-12-19",
+      "home_team": "Miami Hurricanes",
+      "home_team_id": "2390",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "away_team": "TBA",
+      "away_team_id": "112350",
+      "broadcast": "ABC",
+      "event_id": "401935634",
+      "game_date": "2026-12-19",
+      "home_team": "TBA",
+      "home_team_id": "112351",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": ""
+    },
+    {
+      "away_team": "TBA",
+      "away_team_id": "112350",
+      "broadcast": "ESPN2",
+      "event_id": "401935635",
+      "game_date": "2026-12-19",
+      "home_team": "TBA",
+      "home_team_id": "112351",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": ""
+    },
+    {
+      "away_team": "App State Mountaineers",
+      "away_team_id": "2026",
+      "broadcast": "ESPN",
+      "event_id": "401874407",
+      "game_date": "2026-12-21",
+      "home_team": "Middle Tennessee Blue Raiders",
+      "home_team_id": "2393",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Brooks Stadium (SC)"
+    },
+    {
+      "away_team": "Western Michigan Broncos",
+      "away_team_id": "2711",
+      "broadcast": "ESPN",
+      "event_id": "401874408",
+      "game_date": "2026-12-21",
+      "home_team": "Texas State Bobcats",
+      "home_team_id": "326",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Albertsons Stadium"
+    },
+    {
+      "away_team": "Delaware Blue Hens",
+      "away_team_id": "48",
+      "broadcast": "ESPN",
+      "event_id": "401874409",
+      "game_date": "2026-12-22",
+      "home_team": "Miami (OH) RedHawks",
+      "home_team_id": "193",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Juan Ram\u00f3n Loubriel Stadium"
+    },
+    {
+      "away_team": "Toledo Rockets",
+      "away_team_id": "2649",
+      "broadcast": "ESPN",
+      "event_id": "401874410",
+      "game_date": "2026-12-22",
+      "home_team": "Georgia Southern Eagles",
+      "home_team_id": "290",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Acrisure Bounce House"
+    },
+    {
+      "away_team": "Arizona State Sun Devils",
+      "away_team_id": "9",
+      "broadcast": "ESPN",
+      "event_id": "401874411",
+      "game_date": "2026-12-22",
+      "home_team": "Washington Huskies",
+      "home_team_id": "264",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Independence Stadium"
+    },
+    {
+      "away_team": "Louisiana Ragin' Cajuns",
+      "away_team_id": "309",
+      "broadcast": "ESPN",
+      "event_id": "401874412",
+      "game_date": "2026-12-23",
+      "home_team": "Jacksonville State Gamecocks",
+      "home_team_id": "55",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Caesars Superdome"
+    },
+    {
+      "away_team": "UTSA Roadrunners",
+      "away_team_id": "2636",
+      "broadcast": "ESPN",
+      "event_id": "401874413",
+      "game_date": "2026-12-23",
+      "home_team": "Air Force Falcons",
+      "home_team_id": "2005",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Amon G. Carter Stadium"
+    },
+    {
+      "away_team": "Liberty Flames",
+      "away_team_id": "2335",
+      "broadcast": "ESPN",
+      "event_id": "401874414",
+      "game_date": "2026-12-23",
+      "home_team": "New Mexico Lobos",
+      "home_team_id": "167",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Ford Center At The Star"
+    },
+    {
+      "away_team": "Stanford Cardinal",
+      "away_team_id": "24",
+      "broadcast": "CW",
+      "event_id": "401915245",
+      "game_date": "2026-12-23",
+      "home_team": "Oregon State Beavers",
+      "home_team_id": "204",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Snapdragon Stadium"
+    },
+    {
+      "away_team": "Wyoming Cowboys",
+      "away_team_id": "2751",
+      "broadcast": "ESPN",
+      "event_id": "401874415",
+      "game_date": "2026-12-24",
+      "home_team": "Tulane Green Wave",
+      "home_team_id": "2655",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "University Stadium (NM)"
+    },
+    {
+      "away_team": "San Diego State Aztecs",
+      "away_team_id": "21",
+      "broadcast": "ESPN",
+      "event_id": "401874416",
+      "game_date": "2026-12-24",
+      "home_team": "UNLV Rebels",
+      "home_team_id": "2439",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Clarence T.C. Ching Athletics Complex"
+    },
+    {
+      "away_team": "Virginia Cavaliers",
+      "away_team_id": "258",
+      "broadcast": "ABC",
+      "event_id": "401874417",
+      "game_date": "2026-12-26",
+      "home_team": "Northwestern Wildcats",
+      "home_team_id": "77",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Yankee Stadium"
+    },
+    {
+      "away_team": "James Madison Dukes",
+      "away_team_id": "256",
+      "broadcast": "ESPN",
+      "event_id": "401874418",
+      "game_date": "2026-12-26",
+      "home_team": "Pittsburgh Panthers",
+      "home_team_id": "221",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Fenway Park"
+    },
+    {
+      "away_team": "Illinois Fighting Illini",
+      "away_team_id": "356",
+      "broadcast": "ABC",
+      "event_id": "401874419",
+      "game_date": "2026-12-26",
+      "home_team": "North Carolina Tar Heels",
+      "home_team_id": "153",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Bank of America Stadium"
+    },
+    {
+      "away_team": "Marshall Thundering Herd",
+      "away_team_id": "276",
+      "broadcast": "ESPN",
+      "event_id": "401874420",
+      "game_date": "2026-12-26",
+      "home_team": "Central Michigan Chippewas",
+      "home_team_id": "2117",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Hancock Whitney Stadium"
+    },
+    {
+      "away_team": "Minnesota Golden Gophers",
+      "away_team_id": "135",
+      "broadcast": "ABC",
+      "event_id": "401874422",
+      "game_date": "2026-12-26",
+      "home_team": "UCF Knights",
+      "home_team_id": "2116",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Mountain America Stadium"
+    },
+    {
+      "away_team": "Army Black Knights",
+      "away_team_id": "349",
+      "broadcast": "ESPN",
+      "event_id": "401874423",
+      "game_date": "2026-12-28",
+      "home_team": "Virginia Tech Hokies",
+      "home_team_id": "259",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Navy-Marine Corps Memorial Stadium"
+    },
+    {
+      "away_team": "Duke Blue Devils",
+      "away_team_id": "150",
+      "broadcast": "CW",
+      "event_id": "401915453",
+      "game_date": "2026-12-28",
+      "home_team": "Arizona Wildcats",
+      "home_team_id": "12",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Snapdragon Stadium"
+    },
+    {
+      "away_team": "East Carolina Pirates",
+      "away_team_id": "151",
+      "broadcast": "ESPN",
+      "event_id": "401874424",
+      "game_date": "2026-12-29",
+      "home_team": "South Carolina Gamecocks",
+      "home_team_id": "2579",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Protective Stadium"
+    },
+    {
+      "away_team": "Oklahoma State Cowboys",
+      "away_team_id": "197",
+      "broadcast": "ESPN",
+      "event_id": "401874425",
+      "game_date": "2026-12-29",
+      "home_team": "Clemson Tigers",
+      "home_team_id": "228",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "away_team": "Houston Cougars",
+      "away_team_id": "248",
+      "broadcast": "ESPN",
+      "event_id": "401874426",
+      "game_date": "2026-12-29",
+      "home_team": "Oregon Ducks",
+      "home_team_id": "2483",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Alamodome"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "TNT",
+      "event_id": "401874299",
+      "game_date": "2026-12-30",
+      "home_team": "Utah Utes",
+      "home_team_id": "254",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "State Farm Stadium"
+    },
+    {
+      "away_team": "Louisville Cardinals",
+      "away_team_id": "97",
+      "broadcast": "ESPN",
+      "event_id": "401874427",
+      "game_date": "2026-12-30",
+      "home_team": "Auburn Tigers",
+      "home_team_id": "2",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "EverBank Stadium"
+    },
+    {
+      "away_team": "Penn State Nittany Lions",
+      "away_team_id": "213",
+      "broadcast": "ESPN",
+      "event_id": "401874428",
+      "game_date": "2026-12-30",
+      "home_team": "Kentucky Wildcats",
+      "home_team_id": "96",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Nissan Stadium"
+    },
+    {
+      "away_team": "SMU Mustangs",
+      "away_team_id": "2567",
+      "broadcast": "CBS",
+      "event_id": "401874396",
+      "game_date": "2026-12-31",
+      "home_team": "UCLA Bruins",
+      "home_team_id": "26",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Sun Bowl"
+    },
+    {
+      "away_team": "Florida Gators",
+      "away_team_id": "57",
+      "broadcast": "ESPN",
+      "event_id": "401874429",
+      "game_date": "2026-12-31",
+      "home_team": "Nebraska Cornhuskers",
+      "home_team_id": "158",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Raymond James Stadium"
+    },
+    {
+      "away_team": "USC Trojans",
+      "away_team_id": "30",
+      "broadcast": "ESPN",
+      "event_id": "401874430",
+      "game_date": "2026-12-31",
+      "home_team": "Ole Miss Rebels",
+      "home_team_id": "145",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Allegiant Stadium"
+    },
+    {
+      "away_team": "Baylor Bears",
+      "away_team_id": "239",
+      "broadcast": "ESPN",
+      "event_id": "401874431",
+      "game_date": "2026-12-31",
+      "home_team": "Missouri Tigers",
+      "home_team_id": "142",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Reliant Stadium"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "TNT",
+      "event_id": "401874320",
+      "game_date": "2027-01-01",
+      "home_team": "Notre Dame Fighting Irish",
+      "home_team_id": "87",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "AT&T Stadium"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "ESPN",
+      "event_id": "401874321",
+      "game_date": "2027-01-01",
+      "home_team": "Wake Forest Demon Deacons",
+      "home_team_id": "154",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Rose Bowl"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "ABC, ESPN",
+      "event_id": "401874342",
+      "game_date": "2027-01-01",
+      "home_team": "Georgia Bulldogs",
+      "home_team_id": "61",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Mercedes-Benz Stadium"
+    },
+    {
+      "away_team": "Iowa State Cyclones",
+      "away_team_id": "66",
+      "broadcast": "ABC",
+      "event_id": "401874395",
+      "game_date": "2027-01-02",
+      "home_team": "LSU Tigers",
+      "home_team_id": "99",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Simmons Bank Liberty Stadium"
+    },
+    {
+      "away_team": "Oklahoma Sooners",
+      "away_team_id": "201",
+      "broadcast": "ABC",
+      "event_id": "401874432",
+      "game_date": "2027-01-02",
+      "home_team": "Wisconsin Badgers",
+      "home_team_id": "275",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "away_team": "Memphis Tigers",
+      "away_team_id": "235",
+      "broadcast": "ABC",
+      "event_id": "401874433",
+      "game_date": "2027-01-02",
+      "home_team": "Louisiana Tech Bulldogs",
+      "home_team_id": "2348",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Gerald J. Ford Stadium"
+    },
+    {
+      "away_team": "Ohio Bobcats",
+      "away_team_id": "195",
+      "broadcast": "CW",
+      "event_id": "401923399",
+      "game_date": "2027-01-02",
+      "home_team": "North Dakota State Bison",
+      "home_team_id": "2449",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Casino Del Sol Stadium"
+    }
+  ],
+  "generated_at": "2026-12-12T07:38:47Z",
+  "identity_policy": {
+    "authority": "ESPN",
+    "fuzzy_matching": false,
+    "official_event_ids_only": true,
+    "sportsbook_projection_weight": 0.0,
+    "synthetic_ids": false
+  },
+  "market_dates": [
+    "2026-12-12",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "provider_future_matchups": 52,
+  "purpose": "Official ESPN identity coverage for the complete live FanDuel NCAAF market-date horizon; market data never enters projection math.",
+  "version": 1,
+  "window": {
+    "end": "2027-01-02",
+    "start": "2026-12-12"
+  }
+}
