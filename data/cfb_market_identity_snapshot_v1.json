@@ -1,0 +1,167 @@
+{
+  "date_counts": {
+    "2027-01-02": 5,
+    "2027-01-11": 1,
+    "2027-01-14": 1,
+    "2027-01-15": 1
+  },
+  "games": [
+    {
+      "away_team": "Texas Longhorns",
+      "away_team_id": "251",
+      "broadcast": "ABC",
+      "event_id": "401874321",
+      "game_date": "2027-01-02",
+      "home_team": "Wake Forest Demon Deacons",
+      "home_team_id": "154",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Rose Bowl"
+    },
+    {
+      "away_team": "Iowa State Cyclones",
+      "away_team_id": "66",
+      "broadcast": "ABC",
+      "event_id": "401874395",
+      "game_date": "2027-01-02",
+      "home_team": "LSU Tigers",
+      "home_team_id": "99",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Simmons Bank Liberty Stadium"
+    },
+    {
+      "away_team": "Oklahoma Sooners",
+      "away_team_id": "201",
+      "broadcast": "ABC",
+      "event_id": "401874432",
+      "game_date": "2027-01-02",
+      "home_team": "Wisconsin Badgers",
+      "home_team_id": "275",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Camping World Stadium"
+    },
+    {
+      "away_team": "Memphis Tigers",
+      "away_team_id": "235",
+      "broadcast": "ESPN",
+      "event_id": "401874433",
+      "game_date": "2027-01-02",
+      "home_team": "Louisiana Tech Bulldogs",
+      "home_team_id": "2348",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Gerald J. Ford Stadium"
+    },
+    {
+      "away_team": "Ohio Bobcats",
+      "away_team_id": "195",
+      "broadcast": "CW",
+      "event_id": "401923399",
+      "game_date": "2027-01-02",
+      "home_team": "North Dakota State Bison",
+      "home_team_id": "2449",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Casino Del Sol Stadium"
+    },
+    {
+      "away_team": "South Dakota State Jackrabbits",
+      "away_team_id": "2571",
+      "broadcast": "ESPN",
+      "event_id": "401934117",
+      "game_date": "2027-01-11",
+      "home_team": "Montana State Bobcats",
+      "home_team_id": "147",
+      "source_divisions": [
+        "FCS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "FirstBank Stadium"
+    },
+    {
+      "away_team": "TBD",
+      "away_team_id": "-2",
+      "broadcast": "TNT",
+      "event_id": "401874300",
+      "game_date": "2027-01-14",
+      "home_team": "Georgia Bulldogs",
+      "home_team_id": "61",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Hard Rock Stadium"
+    },
+    {
+      "away_team": "Notre Dame Fighting Irish",
+      "away_team_id": "87",
+      "broadcast": "ABC, ESPN",
+      "event_id": "401874301",
+      "game_date": "2027-01-15",
+      "home_team": "Utah Utes",
+      "home_team_id": "254",
+      "source_divisions": [
+        "FBS"
+      ],
+      "sources": [
+        "ESPN college-football FBS/FCS scoreboards"
+      ],
+      "status": "Scheduled",
+      "venue": "Caesars Superdome"
+    }
+  ],
+  "generated_at": "2027-01-02T11:21:48Z",
+  "identity_policy": {
+    "authority": "ESPN",
+    "fuzzy_matching": false,
+    "official_event_ids_only": true,
+    "sportsbook_projection_weight": 0.0,
+    "synthetic_ids": false
+  },
+  "market_dates": [
+    "2027-01-02",
+    "2027-01-11",
+    "2027-01-14",
+    "2027-01-15"
+  ],
+  "provider_future_matchups": 9,
+  "purpose": "Official ESPN identity coverage for the complete live FanDuel NCAAF market-date horizon; market data never enters projection math.",
+  "version": 1,
+  "window": {
+    "end": "2027-01-15",
+    "start": "2027-01-02"
+  }
+}
